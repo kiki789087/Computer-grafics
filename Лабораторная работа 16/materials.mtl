@@ -1,0 +1,21 @@
+newmtl Blue
+Kd 0.117 0.376 0.956
+
+newmtl Green
+Kd 0.034 0.651 0.319
+
+newmtl Yellow
+Kd 0.965 0.521 0.018
+
+newmtl Red
+Kd 0.939 0.165 0.165
+
+newmtl Purple
+Kd 0.527 0.231 0.973
+
+newmtl White
+Kd 0.800 0.800 0.800
+
+newmtl Gray
+Kd 0.100 0.100 0.120
+
